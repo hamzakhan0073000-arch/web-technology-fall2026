@@ -1,4 +1,3 @@
-cat << 'EOF' > assignments/lab06-js-basics-functions/script.js
 // author: hamzakhan0073000-arch
 
 // ===================== Part B =====================
@@ -59,4 +58,3 @@ function isFree(price) {
     return false;
   }
 }
-EOF
