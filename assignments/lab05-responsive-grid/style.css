@@ -1,4 +1,3 @@
-cat << 'EOF' > assignments/lab05-responsive-grid/style.css
 /* author: hamzakhan0073000-arch */
 
 .navbar {
@@ -37,4 +36,3 @@ cat << 'EOF' > assignments/lab05-responsive-grid/style.css
     grid-template-columns: 1fr 1fr;
   }
 }
-EOF

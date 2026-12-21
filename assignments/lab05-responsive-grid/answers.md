@@ -4,8 +4,8 @@
 
 Write ONE word after each colon, from the choices in brackets. Don't change anything else on the line.
 
-- W1 `@media (max-width: 600px)` applies when the screen is 600px or (wider / narrower):
-- W2 Without the viewport tag, a phone pretends its screen is (wide / narrow):
+- W1 `@media (max-width: 600px)` applies when the screen is 600px or (wider / narrower):narrower
+- W2 Without the viewport tag, a phone pretends its screen is (wide / narrow):wide
 
 ## Numbers
 
@@ -24,7 +24,6 @@ words. Don't delete or change the question lines.
 
 ## Q1. Your `@media` block sits below the normal `.cards` rule. On a small screen, why does the rule inside `@media` win? What would go wrong if you moved the whole `@media` block to the top of the file?
 
-Your answer:Your @media block sits below the normal .cards rule. On a small screen, why does the rule inside @media win? What would go wrong if you moved the whole @media block to the top of the file?
 Your answer:
 Kyunki specificity barabar hai, neeche wali rule jeetti hai; agar @media upar chali gayi to neeche wali .cards rule usay override kar degi aur cards stack nahi honge.
 
