@@ -1,4 +1,3 @@
-cat << 'EOF' > assignments/lab07-arrays-objects-json/script.js
 // author: hamzakhan0073000-arch
 
 const marks = [12, 7, 20, 15];
@@ -79,4 +78,3 @@ function priceFromJson(text, index) {
   const menu = JSON.parse(text);
   return menu[index].price;
 }
-EOF
