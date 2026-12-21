@@ -1,4 +1,3 @@
-cat << 'EOF' > assignments/lab08-dom-events-validation/script.js
 // author: hamzakhan0073000-arch
 
 // ---------- Part B ----------
@@ -55,5 +54,3 @@ form.addEventListener("submit", function (event) {
 username.addEventListener("input", function () {
   preview.textContent = "Your badge: " + username.value;
 });
-EOF
-node --test assignments/lab08-dom-events-validation/tests/test.js
